@@ -1,0 +1,14 @@
+{
+  "backend/main.mo": "Empty Motoko actor with no functionality defined.",
+  "feature_evidence.json": "Feature evidence report documenting four implemented features: title display, yellow background, apology letter text display, and highlighted last paragraph, all with high confidence.",
+  "frontend-file-summaries.txt": "JSON summary of three frontend files describing the apology letter app with yellow theme, main App component, global styles, and Tailwind configuration.",
+  "frontend/index.css": "Tailwind CSS base styles with OKLCH color system variables for light and dark themes, defining design tokens for borders, backgrounds, and UI elements.",
+  "frontend/index.html": "HTML entry point with 'Sorry Nish' title, root div for React mounting, and module script reference to main.tsx.",
+  "frontend/src/App.tsx": "Main React component rendering an apology letter with 'Sorry Nish' title, multiple paragraphs of personal apology text, embedded video link, and highlighted final paragraph with amber styling.",
+  "frontend/src/hooks/useActor.ts": "React hook for managing ICP backend actor instances with authentication support, using React Query for caching and automatic invalidation on identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "React context and hook for Internet Identity authentication, managing login state, identity persistence, and AuthClient lifecycle with configurable options.",
+  "frontend/src/index.css": "Tailwind CSS configuration with OKLCH color variables customized for yellow/amber theme and body gradient background from light yellow to warmer yellow.",
+  "frontend/src/main.tsx": "React application entry point setting up QueryClient, InternetIdentityProvider, and rendering the App component into the root element.",
+  "frontend/tailwind.config.js": "Tailwind configuration with Inter font, OKLCH color system, extended design tokens for yellow theme, container settings, and animation plugins.",
+  "project_state.json": "Project state for an apology letter web page titled 'Sorry Nish' with yellow background and highlighted last paragraph. Contains four existing features and four pending feature requests tracking the same requirements."
+}

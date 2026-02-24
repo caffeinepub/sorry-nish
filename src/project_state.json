@@ -1,0 +1,71 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Apology letter web page with title 'Sorry Nish', yellow background, and highlighted last paragraph",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-display-the-title-sorry-nish-prominently-at-the-top-of-the-page",
+      "title": "Display the title 'Sorry Nish' prominently at the top of the page",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-set-the-page-background-color-to-yellow",
+      "title": "Set the page background color to yellow",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-the-complete-apology-letter-text-provided-by-the-user-in-a-readable-format-with-proper-paragraphs-and-spacing",
+      "title": "Display the complete apology letter text provided by the user in a readable format with proper paragraphs and spacing",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-highlight-the-last-paragraph-of-the-letter-starting-with-if-we-never-meet-again-through-my-almost-forever",
+      "title": "Highlight the last paragraph of the letter starting with 'If we never meet again' through 'MY ALMOST FOREVER'",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Display title 'Sorry Nish' at the top of the page",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Set page background to yellow",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Display the provided apology letter text",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Highlight the last paragraph of the letter",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "projectName": "Sorry Nish",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

@@ -1,0 +1,93 @@
+{
+  "kind": "build_request",
+  "title": "Create apology letter page with yellow background",
+  "projectName": "Sorry Nish",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Display the title 'Sorry Nish' prominently at the top of the page",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "make apology letter for me with title that says sorry nish"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The title 'Sorry Nish' appears at the top of the page",
+        "The title is visually prominent and clearly readable"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Set the page background color to yellow",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "make letter in yellow backgrounf"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The entire page background is yellow",
+        "The yellow background is visible across the full viewport"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Display the complete apology letter text provided by the user in a readable format with proper paragraphs and spacing",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "this is the message i need to send"
+        ]
+      },
+      "acceptanceCriteria": [
+        "All letter content is displayed exactly as provided by the user",
+        "The text is formatted with clear paragraph breaks",
+        "The text is readable against the yellow background",
+        "The layout maintains readability on different screen sizes"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Highlight the last paragraph of the letter starting with 'If we never meet again' through 'MY ALMOST FOREVER'",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "last paragraph i want to highlight"
+        ]
+      },
+      "acceptanceCriteria": [
+        "The final paragraph is visually highlighted with a distinct background color or styling",
+        "The highlighting makes the last paragraph stand out from the rest of the letter",
+        "The highlighted text remains readable"
+      ]
+    }
+  ],
+  "constraints": [
+    "Preserve the exact text content provided by the user without editing or correcting spelling/grammar",
+    "Maintain the YouTube link as a functional hyperlink: https://youtu.be/eirq4laOhcU?si=osyc7c04v8npJszh"
+  ],
+  "nonGoals": [
+    "Editing or correcting the letter content",
+    "Adding authentication or user management",
+    "Creating print or download functionality",
+    "Adding interactive elements beyond basic link functionality"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "frontend/src/App.tsx": "Main application component displaying an apology letter with title \"Sorry Nish\", yellow gradient background, letter content in a white card, and highlighted last paragraph with amber styling.",
+  "frontend/src/index.css": "Global styles with OKLCH color system customized for warm yellow/amber theme with gradient background applied to body element.",
+  "frontend/tailwind.config.js": "Tailwind configuration with Inter font family and extended color tokens for the yellow-themed apology letter design."
+}
